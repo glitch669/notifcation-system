@@ -1,0 +1,15 @@
+-------------------------------------------------------------------------------
+Test set: com.example.notification.system.service.service.NotificationWorkerTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 1.159 s <<< FAILURE! -- in com.example.notification.system.service.service.NotificationWorkerTest
+com.example.notification.system.service.service.NotificationWorkerTest.process_success_case -- Time elapsed: 1.147 s <<< FAILURE!
+Wanted but not invoked:
+notificationRepository.save(<any>);
+-> at com.example.notification.system.service.service.NotificationWorkerTest.process_success_case(NotificationWorkerTest.java:35)
+Actually, there were zero interactions with this mock.
+
+	at com.example.notification.system.service.service.NotificationWorkerTest.process_success_case(NotificationWorkerTest.java:35)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+
